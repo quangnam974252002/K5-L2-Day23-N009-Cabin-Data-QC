@@ -1,0 +1,146 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,cab_2078.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+hoso,Nguyen_Van_An_ngap.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+hoso,cab_2252.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật chưa có mã phiếu
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu đã rút
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu đã rút
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,"Phiếu C001 thuộc P001, clip thuộc P002"
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu đã rút
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,ô chưa tick: rut_lai
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu đã rút
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,ô chưa tick: rut_lai
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,ô chưa tick: rut_lai
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,ô chưa tick: rut_lai
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật chưa có mã phiếu
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu đã rút
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,ô chưa tick: rut_lai
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 1,Dữ liệu synthetic nằm trong test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 1,Dữ liệu synthetic nằm trong test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 1,Dữ liệu synthetic nằm trong test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 1,Cùng person_id xuất hiện ở train và test
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 3,Có 7 clip thật; mục tiêu 10
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 3,Có 0 clip thật; mục tiêu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 3,Có 8 clip thật; mục tiêu 10
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,yawn: nhãn khớp 3/63 frame
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,Đoạn mouth=yawn dài 63 frame chưa có event phủ đủ một nửa
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,Đoạn eye=closed dài 48 frame chưa có event phủ đủ một nửa
+dms,cab_1004,300-300,gia_tri_khong_hop_le,cao,DMS,gaze='' không hợp lệ
+dms,cab_1004,301-301,gia_tri_khong_hop_le,cao,DMS,gaze='' không hợp lệ
+dms,cab_1004,302-302,gia_tri_khong_hop_le,cao,DMS,gaze='' không hợp lệ
+dms,cab_1004,303-303,gia_tri_khong_hop_le,cao,DMS,gaze='' không hợp lệ
+dms,cab_1004,304-304,gia_tri_khong_hop_le,cao,DMS,gaze='' không hợp lệ
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,eyes_closed: 18 frame eye=open; nhãn khớp 22/40
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,eyes_closed: 6 frame eye=open; nhãn khớp 30/39
+dms,cab_1007,156-185,chong_lan,cao,DMS,Sự kiện eyes_closed dòng 9 và 10 chồng nhau
+dms,cab_1003,154-171,ear_vs_nhan,tb,DMS × Bài 3,mattrai: EAR dưới 45% trung vị mắt mở của clip
+dms,cab_1004,92-109,ear_vs_nhan,tb,DMS × Bài 3,mattrai: EAR dưới 45% trung vị mắt mở của clip
+dms,cab_1004,92-109,ear_vs_nhan,tb,DMS × Bài 3,matphai: EAR dưới 45% trung vị mắt mở của clip
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,Sai thứ tự trái/phải ảnh ở mattrai/matphai
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,Sai thứ tự trái/phải ảnh ở longmaytrai/longmayphai
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,point_id=20 lặp
+dms,cab_1006,20-80,thieu_skeleton,tb,Bài 3,Thiếu toàn bộ skeleton longmayphai
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,point_id=27 vừa occluded vừa outside
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,"person belt=fastened, ghế S2 không có mask diagonal"
+oms,21,ann=146;145,mat_na_phu_tay,tb,Bài 2,cổ tay pose 10 nằm trong dây chéo
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,x(7) phải nhỏ hơn x(6) theo ảnh
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,x(13) phải nhỏ hơn x(12) theo ảnh
+oms,26,ann=180,pose_occ_out,cao,Bài 4,point 14 vừa occluded vừa outside
+oms,28,ann=194,pose_thieu_scope,tb,Bài 4,"Chỉ 5 điểm Visible, scope=(trống)"
+oms,31,ann=206,thieu_pose,cao,Bài 4,person không có skeleton pose
+hoso,cab_2078.mp4,file+ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,Có tọa độ GPS
+hoso,tran.thi.binh_dms03.mp4,file+ghi_chu,danh_tinh_ten_nang_cao,cao,Ô 2,Tên thật dạng họ.tên.tên
+hoso,cab_2252.mp4,file+ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,Có tọa độ GPS
+hoso,cab_2276.mp4,file+ghi_chu,danh_tinh_bien_so,cao,Ô 2,Có dạng biển số xe
+dms,cab_1008,126-173,mar_vs_nhan,tb,DMS × Bài 3,MAR cao nhưng mouth không phải yawn
+oms,3,ann=18,seat_theo_hong,tb,Bài 1 × Bài 4,"seat=S5, hông nằm trong S4"
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S3 không có person child cùng seat; cần xem ảnh
+oms,15,ann=107,seat_theo_hong,tb,Bài 1 × Bài 4,"seat=S5, hông nằm trong S4"
+oms,15,ann=106;107,ghe_tre_lech,tb,Bài 1,Person giao vùng ghế trẻ em S4 nhưng seat khác
+oms,15,ann=106,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S4 không có person child cùng seat; cần xem ảnh
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S5 không có person child cùng seat; cần xem ảnh
+oms,31,ann=206,belt_khong_can_cu,tb,Bài 2,belt=fastened nhưng không thấy đủ hai vai
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 2,belt=fastened nhưng không thấy đủ hai vai
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S3 không có person child cùng seat; cần xem ảnh
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S4 không có person child cùng seat; cần xem ảnh
+oms,38,ann=246,seat_theo_hong,tb,Bài 1 × Bài 4,"seat=S4, hông nằm trong S3"
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em S4 không có person child cùng seat; cần xem ảnh
+dms,cab_1001,179-180,nhay_diem,tb,Bài 3,12 điểm nhảy quá 10% bề rộng mặt trong khi phần lớn điểm ổn định
+dms,cab_1001,180-181,nhay_diem,tb,Bài 3,12 điểm nhảy quá 10% bề rộng mặt trong khi phần lớn điểm ổn định
+dms,cab_1006,122-122,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,123-123,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,124-124,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,125-125,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,126-126,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,127-127,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,128-128,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,129-129,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,130-130,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,131-131,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,132-132,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,133-133,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,134-134,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,135-135,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,136-136,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,137-137,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,138-138,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,139-139,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,140-140,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,141-141,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,142-142,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,143-143,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,144-144,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,145-145,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,146-146,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,147-147,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,148-148,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,149-149,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,150-150,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,151-151,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,152-152,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,153-153,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,154-154,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,155-155,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,156-156,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,157-157,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,158-158,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,159-159,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,160-160,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,161-161,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,162-162,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,163-163,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,164-164,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,165-165,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,166-166,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,167-167,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,168-168,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,169-169,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,170-170,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,171-171,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,172-172,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,173-173,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,174-174,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,175-175,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,176-176,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,177-177,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,178-178,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,179-179,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,180-180,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,181-181,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,182-182,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,183-183,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,184-184,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,185-185,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,186-186,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,187-187,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1006,188-188,thu_tu_doc,thap,Bài 3,Thứ tự y mắt < mũi < miệng bất thường; cần kiểm ảnh
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3,point_id=11 nằm ngoài hộp mặt
