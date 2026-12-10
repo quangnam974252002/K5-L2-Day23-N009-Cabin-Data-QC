@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,"thu thập tài liệu/kho ảnh, lọc 100 ảnh COCO 2017 có giấy phép mở, kiểm tra giấy phép và hoàn thiện data_manifest.csv.","ghi lại checklist ngắn để kiểm nguồn, giấy phép và độ phủ cảnh cho lần thu thập tiếp theo."
+Synthetic & domain gap,Day 17–18,2,"review 30 ảnh CARLA và ghi lỗi chất lượng ảnh/nhãn, so sánh real_only, synth_only và augmentation","Rà lại ảnh AI có chi tiết tay/chân bất thường và đối chiếu nhãn box"
+Pipeline & active learning,Day 19,2,"Hoàn thành baseline và hai vòng active learning, ghi lại chỉnh sửa box và lỗi FN/FP.","Xem lại lỗi round, rồi đề xuất mẫu hoặc bước kiểm tra tiếp theo trước khi quyết định làm round tiểp theo."
+Road elements & SVM,Day 20,2,"pre-label, báo cáo IAA, edge cases, change_requests và guideline","xem lại một bất đồng trong edge_cases.csv và giải thích cách guideline v1 xử lý"
+Gán nhãn DMS & OMS,Day 21–22,2,"state/landmark và report QC, gán OMS và pose 17 điểm","đối chiếu lại một ca DMS có event/state bất đồng và một ảnh OMS vùng tối."
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thành TODO-1–7 và nhóm quy tắc nâng cao trong src/kiem_cabin.py","mở ảnh xác nhận các cờ nâng cao còn nghi vấn và cập nhật bằng chứng."
